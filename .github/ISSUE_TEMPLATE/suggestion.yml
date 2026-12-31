@@ -1,0 +1,24 @@
+name: Sugerencia o Idea / Feature Suggestion
+description: Propón mejoras de interfaz, modos de juego o accesibilidad.
+title: "[Sugerencia]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área / Area
+      options:
+        - UI / UX y Menús
+        - Combate y Campo 3D
+        - Modo En Línea / Salas Públicas / Ranked
+        - Traducción (ES / EN)
+        - Audio y Visuales
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Descripción / Description
+      placeholder: "Cuéntanos tu idea y qué problema resuelve."
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: Balance de Cartas o Bakugan / Balance Feedback
+description: Sugiere ajustes de balance, sinergias o puntajes competitivos (Ranked 100 pts).
+title: "[Balance]: "
+labels: ["balance"]
+body:
+  - type: input
+    id: piece
+    attributes:
+      label: Bakugan o Carta involucrada / Bakugan or Card
+      placeholder: "ej. Infinity Dragonoid Pyrus / Card ID..."
+    validations:
+      required: true
+  - type: dropdown
+    id: context
+    attributes:
+      label: Entorno / Environment
+      options:
+        - Ranked (100 pts)
+        - Duelo / Duel
+        - Torre de Batalla / Battle Tower
+        - Modo Limitado o Subasta Bakugan / Limited Mode or Auction
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Motivo y propuesta / Reason and suggestion
+      placeholder: "Explica por qué se siente muy fuerte o muy débil y qué cambiarías."
+    validations:
+      required: true

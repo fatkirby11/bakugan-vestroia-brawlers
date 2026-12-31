@@ -1,0 +1,55 @@
+name: Reporte de Error / Bug Report
+description: "Reporta un error visual, de reglas, de red o de guardado en Bakugan: Vestroia Brawlers."
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión del juego / Game version
+      placeholder: "ej. v0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plataforma / Platform
+      options:
+        - Windows (.exe)
+        - Android (.apk)
+        - Otro / Other
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Modo de juego / Game mode
+      options:
+        - Duelo / Duel
+        - Torre de Batalla / Battle Tower
+        - Torneo / Tournament
+        - Modo Limitado / Limited Mode
+        - Subasta Bakugan / Bakugan Auction
+        - Modo En Línea / Online Mode
+        - Ranked
+        - Intercambios / Trades
+        - Tienda y Gacha / Shop and Gacha
+        - Mi Colección / My Collection
+        - Mazos / Decks
+        - Tutoriales / Tutorials
+        - Otro / Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Qué ocurrió y cómo reproducirlo / What happened & steps to reproduce
+      placeholder: "1. Entré a...\n2. Hice clic en...\n3. Ocurrió..."
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: Informe de error del juego (opcional) / Error report from the game
+      description: En Opciones, pestaña «General», pulsa «Copiar informe de error» y pégalo aquí. / In Options, «General» tab, press «Copy error report» and paste it here.
+      render: text
