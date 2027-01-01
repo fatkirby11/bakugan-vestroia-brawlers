@@ -2,6 +2,18 @@
 
 # Cambios
 
+## 1.1.0
+
+**Imágenes en alta calidad**
+
+- Ahora puedes descargar las cartas, los Bakugan, los mapas y los menús en alta calidad desde **Opciones → Video**.
+- Es opcional: la descarga pesa 1,4 GB y la diferencia se nota sobre todo al ampliar las imágenes.
+- Si la descarga se corta, puedes continuarla después. También puedes borrar las imágenes para recuperar el espacio.
+
+**Arreglos**
+
+- Corregido un texto de la Subasta que decía «1 piezas».
+
 ## 1.0.0
 
 **Botón de actualización**
@@ -36,6 +48,18 @@
 - Para jugar juntos, todos necesitan la misma versión.
 
 # English
+
+## 1.1.0
+
+**High-quality images**
+
+- You can now download the cards, Bakugan, maps and menus in high quality from **Options → Video**.
+- It's optional: the download is 1.4 GB and the difference shows mostly when you enlarge the images.
+- If the download is interrupted, you can continue it later. You can also delete the images to free up the space.
+
+**Fixes**
+
+- Fixed an Auction text that said "1 items".
 
 ## 1.0.0
 
