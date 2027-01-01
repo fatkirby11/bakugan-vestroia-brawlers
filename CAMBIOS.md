@@ -2,7 +2,7 @@
 
 # Cambios
 
-## Próxima versión (número pendiente)
+## 1.0.0
 
 **Botón de actualización**
 
@@ -17,6 +17,11 @@
 - Botón nuevo «Terminar mi subasta»: dejas de pujar cuando quieras, conservas lo que ganaste y se completa solo lo que te falte.
 - Un aviso te dice si una puja te deja sin BP para las piezas que te faltan.
 
+**Peso e imágenes**
+
+- El juego pesa un tercio de lo que pesaba.
+- Las cartas y los Bakugan se ven más suaves en el menú, la tienda, la colección y la mano.
+
 **Pantallas**
 
 - El nombre del mazo se lee completo en el selector, y el turno se lee mejor al mirar una partida en el celular.
@@ -26,11 +31,13 @@
 
 **En línea**
 
+- Cada sala empieza con el código oculto. «Mostrar» lo enseña solo en esa sala.
+- En las mesas de cuatro con Bots, la primera Carta Portal de cada jugador va siempre al centro del campo.
 - Para jugar juntos, todos necesitan la misma versión.
 
 # English
 
-## Next version (number pending)
+## 1.0.0
 
 **Update button**
 
@@ -45,6 +52,11 @@
 - New "End My Auction" button: stop bidding whenever you want, keep what you won, and only what you are missing is filled in.
 - A notice tells you if a bid would leave you without BP for the pieces you still need.
 
+**Size and images**
+
+- The game takes up a third of the space it used to.
+- Cards and Bakugan look smoother in the menu, the shop, your collection and your hand.
+
 **Screens**
 
 - The deck name is shown in full in the selector, and the turn is easier to read when watching a match on a phone.
@@ -54,4 +66,6 @@
 
 **Online**
 
+- Every room starts with its code hidden. "Show" reveals it only in that room.
+- At four-player tables with Bots, each player's first Gate Card always goes in the center of the field.
 - To play together, everyone needs the same version.
